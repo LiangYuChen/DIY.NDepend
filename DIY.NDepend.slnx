@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/DIY.NDepend.Core/DIY.NDepend.Core.csproj" />
+    <Project Path="src/DIY.NDepend.Analysis/DIY.NDepend.Analysis.csproj" />
+    <Project Path="src/DIY.NDepend.CQLinq/DIY.NDepend.CQLinq.csproj" />
+    <Project Path="src/DIY.NDepend.Reporting/DIY.NDepend.Reporting.csproj" />
+    <Project Path="src/DIY.NDepend.Console/DIY.NDepend.Console.csproj" />
+    <Project Path="src/DIY.NDepend.Visual/DIY.NDepend.Visual.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/DIY.NDepend.Tests/DIY.NDepend.Tests.csproj" />
+    <Project Path="tests/DIY.NDepend.SampleTarget/SampleTarget.Domain/SampleTarget.Domain.csproj" />
+    <Project Path="tests/DIY.NDepend.SampleTarget/SampleTarget.Infrastructure/SampleTarget.Infrastructure.csproj" />
+    <Project Path="tests/DIY.NDepend.SampleTarget/SampleTarget.App/SampleTarget.App.csproj" />
+  </Folder>
+</Solution>

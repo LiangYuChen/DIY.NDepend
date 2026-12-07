@@ -1,0 +1,25 @@
+# Build outputs
+bin/
+obj/
+TestResults/
+*.nupkg
+*.snupkg
+
+# Generated analysis outputs & snapshots
+out/
+ndepend-out/
+*.ndsnapshot
+
+# IDE & editor files
+.idea/
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db

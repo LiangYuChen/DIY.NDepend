@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <RollForward>Major</RollForward>
+    <RootNamespace>DIY.NDepend.Visual</RootNamespace>
+    <AssemblyName>DIY.NDepend.Visual</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\DIY.NDepend.Core\DIY.NDepend.Core.csproj" />
+    <ProjectReference Include="..\DIY.NDepend.Analysis\DIY.NDepend.Analysis.csproj" />
+    <ProjectReference Include="..\DIY.NDepend.CQLinq\DIY.NDepend.CQLinq.csproj" />
+    <ProjectReference Include="..\DIY.NDepend.Reporting\DIY.NDepend.Reporting.csproj" />
+  </ItemGroup>
+</Project>

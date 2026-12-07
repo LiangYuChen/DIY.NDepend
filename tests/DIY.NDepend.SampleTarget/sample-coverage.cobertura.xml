@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<coverage line-rate="0.55" branch-rate="0.50" version="1.9">
+  <packages>
+    <package name="SampleTarget.Infrastructure" line-rate="0.45" branch-rate="0.40">
+      <classes>
+        <class name="SampleTarget.Infrastructure.ComplexOrderProcessor" filename="InfrastructureServices.cs" line-rate="0.30" branch-rate="0.25">
+          <methods>
+            <method name="ProcessOrder" signature="(int,int,bool,bool,bool,bool,bool)" line-rate="0.30" branch-rate="0.25">
+              <lines>
+                <line number="12" hits="1" />
+                <line number="13" hits="1" />
+                <line number="14" hits="1" />
+                <line number="16" hits="0" />
+                <line number="18" hits="0" />
+                <line number="20" hits="0" />
+                <line number="22" hits="0" />
+                <line number="26" hits="0" />
+                <line number="34" hits="0" />
+                <line number="42" hits="1" />
+              </lines>
+            </method>
+            <method name="GetItem" signature="(int)" line-rate="1.0" branch-rate="1.0">
+              <lines>
+                <line number="9" hits="3" />
+              </lines>
+            </method>
+          </methods>
+        </class>
+      </classes>
+    </package>
+    <package name="SampleTarget.Domain" line-rate="0.90" branch-rate="0.90">
+      <classes>
+        <class name="SampleTarget.Domain.DomainItem" filename="DomainTypes.cs" line-rate="1.0" branch-rate="1.0">
+          <methods>
+            <method name="FormatLabel" signature="(string)" line-rate="1.0" branch-rate="1.0">
+              <lines>
+                <line number="59" hits="5" />
+                <line number="60" hits="5" />
+              </lines>
+            </method>
+          </methods>
+        </class>
+      </classes>
+    </package>
+  </packages>
+</coverage>

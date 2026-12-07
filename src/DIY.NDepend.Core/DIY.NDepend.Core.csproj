@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>DIY.NDepend.Core</RootNamespace>
+    <AssemblyName>DIY.NDepend.Core</AssemblyName>
+  </PropertyGroup>
+</Project>

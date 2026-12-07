@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>SampleTarget.Infrastructure</RootNamespace>
+    <AssemblyName>SampleTarget.Infrastructure</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SampleTarget.Domain\SampleTarget.Domain.csproj" />
+  </ItemGroup>
+</Project>

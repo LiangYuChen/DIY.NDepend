@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <IsPackable>false</IsPackable>
+    <IsTestProject>true</IsTestProject>
+    <RootNamespace>DIY.NDepend.Tests</RootNamespace>
+    <AssemblyName>DIY.NDepend.Tests</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio">
+      <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+      <PrivateAssets>all</PrivateAssets>
+    </PackageReference>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\DIY.NDepend.Core\DIY.NDepend.Core.csproj" />
+    <ProjectReference Include="..\..\src\DIY.NDepend.Analysis\DIY.NDepend.Analysis.csproj" />
+    <ProjectReference Include="..\..\src\DIY.NDepend.CQLinq\DIY.NDepend.CQLinq.csproj" />
+    <ProjectReference Include="..\..\src\DIY.NDepend.Reporting\DIY.NDepend.Reporting.csproj" />
+    <ProjectReference Include="..\..\src\DIY.NDepend.Console\DIY.NDepend.Console.csproj" />
+    <ProjectReference Include="..\..\src\DIY.NDepend.Visual\DIY.NDepend.Visual.csproj" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>DIY.NDepend.Analysis</RootNamespace>
+    <AssemblyName>DIY.NDepend.Analysis</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.CodeAnalysis.CSharp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\DIY.NDepend.Core\DIY.NDepend.Core.csproj" />
+  </ItemGroup>
+</Project>

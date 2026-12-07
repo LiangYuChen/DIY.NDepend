@@ -1,0 +1,11 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>SampleTarget.App</RootNamespace>
+    <AssemblyName>SampleTarget.App</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SampleTarget.Domain\SampleTarget.Domain.csproj" />
+    <ProjectReference Include="..\SampleTarget.Infrastructure\SampleTarget.Infrastructure.csproj" />
+  </ItemGroup>
+</Project>

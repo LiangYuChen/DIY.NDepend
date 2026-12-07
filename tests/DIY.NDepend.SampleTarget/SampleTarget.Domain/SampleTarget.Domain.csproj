@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>SampleTarget.Domain</RootNamespace>
+    <AssemblyName>SampleTarget.Domain</AssemblyName>
+  </PropertyGroup>
+</Project>

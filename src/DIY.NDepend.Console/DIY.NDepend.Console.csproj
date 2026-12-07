@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <RollForward>Major</RollForward>
+    <RootNamespace>DIY.NDepend.Console</RootNamespace>
+    <AssemblyName>DIY.NDepend.Console</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\DIY.NDepend.Core\DIY.NDepend.Core.csproj" />
+    <ProjectReference Include="..\DIY.NDepend.Analysis\DIY.NDepend.Analysis.csproj" />
+    <ProjectReference Include="..\DIY.NDepend.CQLinq\DIY.NDepend.CQLinq.csproj" />
+    <ProjectReference Include="..\DIY.NDepend.Reporting\DIY.NDepend.Reporting.csproj" />
+  </ItemGroup>
+</Project>
